@@ -1,0 +1,121 @@
+ProductID,Category,Name,Price,Cost
+P001,Electronics,Laptop,234.54,193.63
+P002,Electronics,Smartphone,112.01,86.13
+P003,Electronics,Tablet,334.39,222.26
+P004,Electronics,Headphones,332.32,268.19
+P005,Electronics,Smart Watch,157.1,129.47
+P006,Electronics,Camera,99.2,69.5
+P007,Electronics,Speaker,16.54,12.83
+P008,Electronics,Monitor,284.3,196.72
+P009,Electronics,Keyboard,102.61,70.03
+P010,Electronics,Mouse,293.25,243.78
+P011,Electronics,USB Hub,367.52,242.72
+P012,Electronics,Webcam,133.82,105.37
+P013,Electronics,Printer,388.38,287.38
+P014,Electronics,Router,40.24,32.36
+P015,Electronics,Charger,375.29,255.01
+P016,Electronics,Power Bank,371.55,243.1
+P017,Electronics,TV,267.29,163.19
+P018,Electronics,Gaming Console,168.99,116.67
+P019,Electronics,Earbuds,369.1,249.67
+P020,Electronics,Smart TV,378.38,259.2
+P021,Clothing,T-Shirt,259.81,212.85
+P022,Clothing,Jeans,96.08,72.23
+P023,Clothing,Jacket,37.24,28.54
+P024,Clothing,Dress,46.11,34.8
+P025,Clothing,Sneakers,262.64,192.53
+P026,Clothing,Boots,147.81,114.2
+P027,Clothing,Hat,135.82,83.76
+P028,Clothing,Scarf,289.18,196.17
+P029,Clothing,Gloves,84.79,55.49
+P030,Clothing,Shorts,72.92,53.2
+P031,Clothing,Sweater,441.8,296.91
+P032,Clothing,Coat,255.32,169.3
+P033,Clothing,Blazer,392.94,253.64
+P034,Clothing,Skirt,88.13,72.57
+P035,Clothing,Socks,129.49,98.06
+P036,Clothing,Polo Shirt,109.22,67.24
+P037,Clothing,Hoodie,353.55,263.53
+P038,Clothing,Cargo Pants,273.33,198.35
+P039,Clothing,Leggings,386.49,274.79
+P040,Clothing,Raincoat,109.0,83.14
+P041,Food & Beverage,Coffee Beans,224.89,170.6
+P042,Food & Beverage,Green Tea,284.63,177.45
+P043,Food & Beverage,Protein Bar,159.51,122.82
+P044,Food & Beverage,Olive Oil,427.74,299.27
+P045,Food & Beverage,Honey,38.86,31.82
+P046,Food & Beverage,Granola,55.37,37.35
+P047,Food & Beverage,Pasta,331.73,238.66
+P048,Food & Beverage,Hot Sauce,32.56,23.74
+P049,Food & Beverage,Almond Milk,429.79,298.86
+P050,Food & Beverage,Juice Pack,462.67,291.47
+P051,Food & Beverage,Energy Drink,12.79,8.39
+P052,Food & Beverage,Chips,297.12,206.1
+P053,Food & Beverage,Chocolate,124.6,83.71
+P054,Food & Beverage,Crackers,52.91,37.91
+P055,Food & Beverage,Cereal,226.22,138.85
+P056,Food & Beverage,Yogurt,347.27,263.38
+P057,Food & Beverage,Nuts Mix,195.48,152.67
+P058,Food & Beverage,Salsa,436.5,274.23
+P059,Food & Beverage,Soup Can,138.4,93.04
+P060,Food & Beverage,Smoothie,234.28,184.65
+P061,Home & Garden,Sofa,331.74,229.94
+P062,Home & Garden,Coffee Table,337.64,234.69
+P063,Home & Garden,Desk Lamp,6.96,5.17
+P064,Home & Garden,Bookshelf,17.39,10.75
+P065,Home & Garden,Throw Pillow,415.95,264.22
+P066,Home & Garden,Candle Set,117.36,95.72
+P067,Home & Garden,Wall Art,429.31,264.01
+P068,Home & Garden,Rug,42.94,30.27
+P069,Home & Garden,Curtains,39.2,25.42
+P070,Home & Garden,Plant Pot,290.45,230.92
+P071,Home & Garden,Garden Hose,210.18,145.21
+P072,Home & Garden,Rake,132.49,83.19
+P073,Home & Garden,Shovel,168.17,129.83
+P074,Home & Garden,Watering Can,250.81,164.09
+P075,Home & Garden,Outdoor Chair,86.23,64.34
+P076,Home & Garden,BBQ Grill,445.6,298.57
+P077,Home & Garden,Storage Box,192.35,134.24
+P078,Home & Garden,Picture Frame,52.96,40.7
+P079,Home & Garden,Mirror,153.42,104.74
+P080,Home & Garden,Blanket,94.68,72.88
+P081,Sports,Yoga Mat,38.49,25.94
+P082,Sports,Dumbbell Set,116.6,72.54
+P083,Sports,Running Shoes,318.55,258.59
+P084,Sports,Bicycle,112.89,75.21
+P085,Sports,Tennis Racket,85.9,68.2
+P086,Sports,Football,409.38,280.98
+P087,Sports,Basketball,224.33,144.44
+P088,Sports,Swimming Goggles,312.69,243.21
+P089,Sports,Gym Bag,46.82,33.59
+P090,Sports,Jump Rope,183.26,129.96
+P091,Sports,Resistance Band,330.78,220.08
+P092,Sports,Treadmill,367.48,295.33
+P093,Sports,Cycling Helmet,167.42,123.77
+P094,Sports,Knee Pad,340.03,259.19
+P095,Sports,Golf Club,85.67,61.11
+P096,Sports,Cricket Bat,171.58,129.46
+P097,Sports,Badminton Set,127.12,78.69
+P098,Sports,Skipping Rope,215.47,135.72
+P099,Sports,Skateboard,204.63,167.35
+P100,Sports,Boxing Gloves,472.53,299.79
+P101,Beauty,Moisturiser,470.27,290.85
+P102,Beauty,Lipstick,325.56,255.37
+P103,Beauty,Foundation,192.17,148.26
+P104,Beauty,Perfume,151.23,123.31
+P105,Beauty,Shampoo,191.95,116.8
+P106,Beauty,Conditioner,129.24,83.23
+P107,Beauty,Face Mask,193.58,139.23
+P108,Beauty,Eye Shadow,473.63,287.41
+P109,Beauty,Nail Polish,257.36,168.95
+P110,Beauty,Sunscreen,67.57,50.67
+P111,Beauty,Serum,424.71,290.77
+P112,Beauty,Body Lotion,253.46,164.95
+P113,Beauty,Blush,31.98,21.86
+P114,Beauty,Mascara,242.85,153.34
+P115,Beauty,Hair Oil,83.97,51.44
+P116,Beauty,Toner,36.75,28.63
+P117,Beauty,Cleanser,271.5,180.54
+P118,Beauty,BB Cream,93.28,74.39
+P119,Beauty,Lip Gloss,350.81,267.63
+P120,Beauty,Face Wash,266.73,180.38
